@@ -12,7 +12,7 @@
 <body>
 <div data-include="components/header.html"></div>
     <main>
-        <!-- Comment: id "form" is the form that scripts/introduction.js and scripts/generate-code.js listen to. id "courses" is the fieldset that holds the course rows. id "add-course" and id "clear" are the Add Course and Clear buttons the script attaches click handlers to. Class "course" marks one course row so the scripts can find, copy, reset and delete rows. ids "generate-html", "generate-json" and "generate-xml" are the buttons that scripts/generate-code.js uses to show raw code. id "code-output" is the section where the generated textareas are appended. -->
+        <!-- Comment: id "form" is the form that scripts/introduction.js and scripts/generate-code.js listen to. id "courses" is the fieldset that holds the course rows. id "add-course" and id "clear" are the Add Course and Clear buttons the script attaches click handlers to. Class "course" marks one course row so the scripts can find, copy, reset and delete rows. ids "generate-html", "generate-json" and "generate-xml" are the buttons that scripts/generate-code.js uses to show raw code. The div with id "code-output" is needed because no semantic element fits: it is a generic container that scripts/generate-code.js appends the generated textareas to, and it has no meaning of its own. The divs with data-include (header and footer) are needed as generic placeholders that scripts/HTMLInclude.min.js replaces with the shared header and footer files. -->
         <h2>Introduction Form</h2>
         <h3>Please Submit the Form Below</h3>
 
@@ -97,6 +97,7 @@
             <button type="button" id="generate-xml">Generate XML</button>
         </form>
 
+        <!-- div: generic container where scripts/generate-code.js appends the generated code textareas -->
         <div id="code-output" aria-live="polite"></div>
     </main>
 <div data-include="components/footer.html"></div>
