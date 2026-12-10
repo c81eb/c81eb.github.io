@@ -13,7 +13,7 @@ Meeting a published set of web standards and checking pages with HTML/CSS valida
 Version control with Git/GitHub and continuous deployment through GitHub Pages
 
 📚 About the course: 
-ITIS 3135 covers front-end web development: building standards-compliant, validated web pages and applications. Assignment instructions and course standards are published on the instructor's course site: ITIS 3135 course home
+ITIS 3135 covers front-end web development: building standards-compliant, validated web pages and applications. Assignment instructions and course standards are published on the instructor's course site: https://divonbriesen.github.io/teaching/itis3135/
 
 🗂️ Repository structure: 
 Path	Description
@@ -33,5 +33,3 @@ cd c81eb.github.io
 python3 -m http.server 8000
 # then visit http://localhost:8000
 
-📬 Contact: 
-Connect with me on LinkedIn · GitHub: @c81eb
